@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: var(--primary-color);
+  --color-secondary: var(--secondary-color);
+}
+
+:root {
+  --primary-color: #22c55e;
+  --secondary-color: #000000;
+}
+
+body {
+  @apply bg-gray-50 text-gray-900 antialiased;
+}
